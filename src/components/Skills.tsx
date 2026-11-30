@@ -161,7 +161,7 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-ember-800 py-24 text-white sm:py-32"
+      className="relative overflow-hidden bg-[#05070c] py-14 text-white sm:py-16"
     >
       <Atmosphere tone="wine" />
 
@@ -174,59 +174,55 @@ export function Skills() {
           light
         />
 
-        <div className="mt-10 flex flex-wrap gap-2">
-          {highlightSkills.map((skill) => (
-            <span
+        <div className="mt-6 flex flex-wrap gap-2">
+          {highlightSkills.map((skill, index) => (
+            <motion.span
               key={skill.name}
-              className={`rounded-full border px-3.5 py-2 font-sans text-xs font-semibold ${skill.color}`}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.04 }}
+              whileHover={{ y: -3 }}
+              className={`rounded-full border px-3 py-1.5 font-sans text-xs font-semibold ${skill.color}`}
             >
               {skill.name}
-            </span>
+            </motion.span>
           ))}
         </div>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
           {skillGroups.map((group, index) => {
             const Icon = group.icon;
 
             return (
               <motion.article
                 key={group.title}
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{
-                  duration: 0.55,
-                  delay: index * 0.05,
-                  ease: easeOut,
-                }}
-                className={`group rounded-2xl border p-6 shadow-[0_18px_40px_-30px_rgba(10,22,40,0.35)] transition duration-400 hover:-translate-y-1 ${group.tone.card}`}
+                transition={{ duration: 0.5, delay: index * 0.04, ease: easeOut }}
+                whileHover={{ y: -6 }}
+                className={`group rounded-2xl border p-4 ${group.tone.card}`}
               >
-                <div className={`mb-5 h-1.5 w-12 rounded-full ${group.tone.bar}`} />
-
-                <div className="flex items-start gap-3">
-                  <div
-                    className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${group.tone.icon}`}
+                <div className="flex items-center gap-3">
+                  <motion.div
+                    whileHover={{ rotate: 8 }}
+                    className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${group.tone.icon}`}
                   >
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h3
-                      className={`font-display text-xl font-bold tracking-display ${group.tone.title}`}
-                    >
-                      {group.title}
-                    </h3>
-                    <p className={`mt-2 font-sans text-sm leading-6 opacity-70 ${group.tone.title}`}>
-                      {group.summary}
-                    </p>
-                  </div>
+                    <Icon className="h-4 w-4" />
+                  </motion.div>
+                  <h3 className={`font-display text-lg font-bold ${group.tone.title}`}>
+                    {group.title}
+                  </h3>
                 </div>
-
-                <div className="mt-6 flex flex-wrap gap-2">
+                <p className={`mt-3 font-sans text-xs leading-5 opacity-75 ${group.tone.title}`}>
+                  {group.summary}
+                </p>
+                <div className="mt-3 flex flex-wrap gap-1.5">
                   {group.skills.map((skill) => (
                     <span
                       key={skill}
-                      className={`inline-flex items-center rounded-full px-3.5 py-1.5 font-sans text-[0.68rem] font-semibold tracking-wide ${group.tone.tag}`}
+                      className={`inline-flex rounded-full px-2.5 py-1 font-sans text-[0.65rem] font-semibold ${group.tone.tag}`}
                     >
                       {skill}
                     </span>

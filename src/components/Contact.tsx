@@ -1,4 +1,6 @@
+import { motion } from "framer-motion";
 import { ArrowUpRight, Linkedin, Mail, Phone } from "lucide-react";
+import { easeOut } from "../lib/motion";
 import { Atmosphere } from "./ui/Atmosphere";
 
 const links = [
@@ -24,46 +26,60 @@ const links = [
 
 export function Contact() {
   return (
-    <section id="contact" className="relative overflow-hidden bg-ember-900 py-24 text-white sm:py-32">
+    <section
+      id="contact"
+      className="relative overflow-hidden bg-[#050505] py-14 text-white sm:py-16"
+    >
       <Atmosphere tone="wine" />
       <div className="relative mx-auto max-w-[88rem] px-4 sm:px-6 lg:px-10">
-        <div className="frame relative overflow-hidden border-white/10 bg-[radial-gradient(ellipse_at_top_left,rgba(168,77,92,0.35),transparent_42%),#3f1118] p-8 sm:p-14">
-          <p className="eyebrow">Contact</p>
-          <h2 className="mt-6 max-w-4xl font-display text-[clamp(3rem,7vw,6.5rem)] font-semibold leading-[0.9] tracking-[-0.05em]">
-            Let’s build the next product.
-          </h2>
-          <p className="mt-6 max-w-xl font-sans text-base font-light leading-8 text-white/60">
-            Product leadership, React / Node platforms, and team-driven delivery.
-          </p>
-          <a href="mailto:praveenraja60@gmail.com" className="btn-primary mt-10">
-            Email Praveen
-            <ArrowUpRight className="h-4 w-4" />
-          </a>
+        <div className="frame relative overflow-hidden border-white/10 bg-[radial-gradient(ellipse_at_top_left,rgba(0,160,227,0.35),transparent_42%),radial-gradient(ellipse_at_bottom_right,rgba(255,23,68,0.28),transparent_40%),#050505]">
+          <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-10 lg:p-10">
+            <div>
+              <p className="eyebrow">Contact</p>
+              <h2 className="mt-3 max-w-xl font-display text-[clamp(2.4rem,5vw,4.25rem)] font-semibold leading-[0.95] tracking-[-0.045em]">
+                Let’s build the next product.
+              </h2>
+              <p className="mt-4 max-w-md font-sans text-sm font-light leading-6 text-white/60">
+                Product leadership, React / Node platforms, and team-driven delivery.
+              </p>
+              <a href="mailto:praveenraja60@gmail.com" className="btn-primary mt-6">
+                Email Praveen
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+            </div>
 
-          <div className="mt-14 grid gap-3 md:grid-cols-3">
-            {links.map((link) => {
-              const Icon = link.icon;
-              return (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  target={link.label === "LinkedIn" ? "_blank" : undefined}
-                  rel={link.label === "LinkedIn" ? "noopener noreferrer" : undefined}
-                  className="group flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-5 py-4 transition hover:border-white/30"
-                >
-                  <span>
-                    <span className="flex items-center gap-2 font-sans text-[0.68rem] uppercase tracking-[0.18em] text-white/45">
-                      <Icon className="h-3.5 w-3.5" />
-                      {link.label}
+            <div className="flex flex-col gap-2.5">
+              {links.map((link, index) => {
+                const Icon = link.icon;
+                return (
+                  <motion.a
+                    key={link.label}
+                    href={link.href}
+                    target={link.label === "LinkedIn" ? "_blank" : undefined}
+                    rel={link.label === "LinkedIn" ? "noopener noreferrer" : undefined}
+                    initial={{ opacity: 0, x: 16 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true, amount: 0.4 }}
+                    transition={{ duration: 0.45, delay: index * 0.07, ease: easeOut }}
+                    whileHover={{ x: 4 }}
+                    className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-black/25 px-3.5 py-3 transition duration-300 hover:border-white/30 hover:bg-black/40"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition duration-300 group-hover:border-white/30 group-hover:bg-ember-500 group-hover:text-white">
+                      <Icon className="h-4 w-4" />
                     </span>
-                    <span className="mt-2 block truncate font-sans text-sm text-white">
-                      {link.value}
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-sans text-[0.62rem] uppercase tracking-[0.18em] text-white/45">
+                        {link.label}
+                      </span>
+                      <span className="mt-0.5 block truncate font-sans text-sm text-white">
+                        {link.value}
+                      </span>
                     </span>
-                  </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-white" />
-                </a>
-              );
-            })}
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-white/35 transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
+                  </motion.a>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>

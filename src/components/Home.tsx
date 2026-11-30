@@ -1,4 +1,5 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 import { ArrowDownRight } from "lucide-react";
 import portrait from "../assets/portrait.png";
 import { easeOut, fadeUp, staggerContainer } from "../lib/motion";
@@ -11,14 +12,22 @@ const heroStats = [
 ];
 
 export function Home() {
+  const stage = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: stage,
+    offset: ["start start", "end start"],
+  });
+  const portraitY = useTransform(scrollYProgress, [0, 1], [0, 70]);
+
   return (
     <section
+      ref={stage}
       id="home"
-      className="relative min-h-[100svh] overflow-hidden bg-black text-white"
+      className="relative overflow-hidden bg-black text-white"
     >
       <Atmosphere />
 
-      <div className="relative z-10 mx-auto grid min-h-[100svh] max-w-[88rem] items-end gap-10 px-4 pb-10 pt-28 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-16 lg:px-10 lg:pb-16 lg:pt-32">
+      <div className="relative z-10 mx-auto grid max-w-[88rem] items-center gap-8 px-4 pb-10 pt-24 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:px-8 lg:pb-14 lg:pt-28">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
@@ -29,14 +38,36 @@ export function Home() {
           </motion.p>
           <motion.h1
             variants={fadeUp}
-            className="mt-6 font-display text-[clamp(4.2rem,9vw,8.4rem)] font-semibold leading-[0.86] tracking-[-0.055em] text-white"
+            className="mt-4 font-display text-[clamp(3.4rem,7vw,6.4rem)] font-semibold leading-[0.88] tracking-[-0.055em] text-white"
           >
-            Praveen
-            <span className="block text-white/80">Rajkumar</span>
+            {"Praveen".split("").map((letter, index) => (
+              <motion.span
+                key={`p-${index}`}
+                className="inline-block"
+                initial={{ y: "40%", opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.55, delay: 0.08 + index * 0.035, ease: easeOut }}
+              >
+                {letter}
+              </motion.span>
+            ))}
+            <span className="block text-white/80">
+              {"Rajkumar".split("").map((letter, index) => (
+                <motion.span
+                  key={`r-${index}`}
+                  className="inline-block"
+                  initial={{ y: "40%", opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  transition={{ duration: 0.55, delay: 0.28 + index * 0.035, ease: easeOut }}
+                >
+                  {letter}
+                </motion.span>
+              ))}
+            </span>
           </motion.h1>
           <motion.p
             variants={fadeUp}
-            className="mt-8 max-w-xl font-sans text-base font-light leading-8 text-white/60 sm:text-lg"
+            className="mt-5 max-w-xl font-sans text-base font-light leading-7 text-white/60"
           >
             Product development across HRMS, ticket systems, and supply
             platforms. Full-stack with React.js and Node.js — cinematic
@@ -45,7 +76,7 @@ export function Home() {
 
           <motion.div
             variants={fadeUp}
-            className="mt-10 flex flex-wrap items-center gap-3"
+            className="mt-6 flex flex-wrap items-center gap-3"
           >
             <a href="#projects" className="btn-primary">
               Selected work
@@ -58,7 +89,7 @@ export function Home() {
 
           <motion.div
             variants={fadeUp}
-            className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-6"
+            className="mt-8 grid max-w-lg grid-cols-3 gap-3 border-t border-white/10 pt-5"
           >
             {heroStats.map((stat, index) => (
               <motion.div
@@ -83,31 +114,49 @@ export function Home() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 28 }}
-          animate={{ opacity: 1, y: 0 }}
+          style={{ y: portraitY }}
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.12, ease: easeOut }}
-          className="relative"
+          className="relative mx-auto w-full max-w-sm"
         >
-          <div className="frame relative shadow-[0_40px_120px_-50px_rgba(0,0,0,0.9)]">
+          <motion.div
+            className="absolute -inset-5 rounded-full border border-cobalt-400/40"
+            animate={{ rotate: -360 }}
+            transition={{ duration: 36, repeat: Infinity, ease: "linear" }}
+            aria-hidden="true"
+          />
+          <motion.div
+            className="absolute -inset-3 rounded-full border border-dashed border-ember-400/80"
+            animate={{ rotate: 360 }}
+            transition={{ duration: 22, repeat: Infinity, ease: "linear" }}
+            aria-hidden="true"
+          />
+          <motion.div
+            animate={{ y: [0, -8, 0] }}
+            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+            className="relative mx-auto aspect-square w-[min(100%,22rem)] overflow-hidden rounded-full border-4 border-white/80 shadow-[0_30px_80px_-30px_rgba(255,23,68,0.65)]"
+          >
             <img
               src={portrait}
               alt="Praveen Rajkumar"
-              className="aspect-[4/5] w-full object-cover object-[center_12%] sm:aspect-[5/6]"
+              className="h-full w-full object-cover object-[center_18%]"
               loading="eager"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent p-6 pt-24">
-              <p className="font-sans text-[0.68rem] uppercase tracking-[0.22em] text-white/60">
-                Digylax · Product Development
-              </p>
-              <p className="mt-2 font-display text-2xl font-semibold tracking-display">
-                Available for leadership roles
-              </p>
-            </div>
-          </div>
-          <div
-            className="absolute -left-4 top-10 hidden h-24 w-24 rounded-full border border-ember-500/40 sm:block"
-            aria-hidden="true"
-          />
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: [10, 0, -4, 0] }}
+            transition={{ delay: 0.45, duration: 1.1, ease: easeOut }}
+            className="absolute -bottom-4 left-1/2 w-max max-w-[16rem] -translate-x-1/2 rounded-2xl bg-ember-600 px-4 py-2 text-center text-white shadow-[0_16px_40px_-18px_rgba(255,23,68,0.9)]"
+          >
+            <p className="font-sans text-[0.68rem] uppercase tracking-[0.16em]">
+              Digylax · Product Development
+            </p>
+            <p className="mt-1 font-display text-sm font-semibold">
+              Available for leadership roles
+            </p>
+          </motion.div>
         </motion.div>
       </div>
     </section>

@@ -1,3 +1,4 @@
+import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -43,13 +44,18 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className={`rounded-full px-3.5 py-2 font-sans text-[0.78rem] transition ${
-                active === item.href
-                  ? "bg-white text-charcoal"
-                  : "text-white/65 hover:text-white"
+              className={`relative rounded-full px-3.5 py-2 font-sans text-[0.78rem] transition ${
+                active === item.href ? "text-charcoal" : "text-white/65 hover:text-white"
               }`}
             >
-              {item.label}
+              {active === item.href && (
+                <motion.span
+                  layoutId="nav-pill"
+                  className="absolute inset-0 rounded-full bg-white"
+                  transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                />
+              )}
+              <span className="relative z-10">{item.label}</span>
             </a>
           ))}
         </div>
@@ -72,8 +78,15 @@ export function Navbar() {
         </button>
       </nav>
 
+      <AnimatePresence>
       {isOpen && (
-        <div className="mx-auto mt-2 max-w-[88rem] rounded-3xl border border-white/10 bg-black/95 p-4 text-white backdrop-blur-xl md:hidden">
+        <motion.div
+          initial={{ opacity: 0, y: -8 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -8 }}
+          transition={{ duration: 0.25 }}
+          className="mx-auto mt-2 max-w-[88rem] rounded-3xl border border-white/10 bg-black/95 p-4 text-white backdrop-blur-xl md:hidden"
+        >
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -89,10 +102,11 @@ export function Navbar() {
             download="Praveen_Rajkumar_Resume.pdf"
             className="mt-2 flex justify-center rounded-full bg-white py-3 font-sans text-sm font-semibold text-charcoal"
           >
-            Resume
-          </a>
-        </div>
+          Resume
+        </a>
+        </motion.div>
       )}
+      </AnimatePresence>
     </header>
   );
 }

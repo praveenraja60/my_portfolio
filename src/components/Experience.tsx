@@ -203,7 +203,7 @@ export function Experience() {
   return (
     <section
       id="experience"
-      className="relative overflow-hidden bg-black py-24 text-white sm:py-32"
+      className="relative overflow-hidden bg-black py-14 text-white sm:py-16"
     >
       <Atmosphere />
       <div className="relative mx-auto max-w-[88rem] px-4 sm:px-6 lg:px-10">
@@ -226,13 +226,13 @@ export function Experience() {
           </motion.p>
         </motion.div>
 
-        <div className="relative mt-16">
+        <div className="relative mt-8">
           <div
             className="absolute left-[1.35rem] top-6 hidden h-[calc(100%-3rem)] w-px bg-gradient-to-b from-white/30 to-transparent md:block"
             aria-hidden="true"
           />
 
-          <ol className="space-y-7">
+          <ol className="space-y-4">
             {experiences.map((exp, index) => (
               <motion.li
                 key={`${exp.company}-${exp.date}`}
@@ -254,7 +254,7 @@ export function Experience() {
                 />
 
                 <article
-                  className={`frame p-6 transition duration-500 hover:border-white/25 sm:p-8 ${
+                  className={`frame p-4 transition duration-500 hover:-translate-y-1 hover:border-white/25 sm:p-5 ${
                     exp.current ? "border-ember-500/40" : ""
                   }`}
                 >

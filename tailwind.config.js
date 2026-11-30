@@ -4,31 +4,31 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Wine red — accents and colored surfaces
+        // Neon red — primary accent
         ember: {
-          50: '#fbf4f5',
-          100: '#f3e2e4',
-          200: '#e4c0c5',
-          300: '#c98992',
-          400: '#a84d5c',
-          500: '#8b2332',
-          600: '#72202c',
-          700: '#5a1822',
-          800: '#3f1118',
-          900: '#260a0e',
+          50: '#fff1f3',
+          100: '#ffd6dc',
+          200: '#ffadba',
+          300: '#ff6b80',
+          400: '#ff3355',
+          500: '#ff1744',
+          600: '#e1062e',
+          700: '#b00020',
+          800: '#6e0014',
+          900: '#3a000a',
         },
-        // Cobalt blue — secondary accent
+        // Cerulean blue — secondary accent
         cobalt: {
-          50: '#eff5ff',
-          100: '#dbe8ff',
-          200: '#bdd5ff',
-          300: '#90b8ff',
-          400: '#5a91ff',
-          500: '#0047ab',
-          600: '#003d96',
-          700: '#00327a',
-          800: '#00285f',
-          900: '#001a3d',
+          50: '#e8f8ff',
+          100: '#c5eeff',
+          200: '#8fddff',
+          300: '#4ec8ff',
+          400: '#1aadf0',
+          500: '#00a0e3',
+          600: '#007ba7',
+          700: '#005f82',
+          800: '#043e56',
+          900: '#021f2c',
         },
         // Cool light surfaces (About)
         cream: {
@@ -44,8 +44,8 @@ export default {
         },
         // Midnight navy — dark surfaces / text
         charcoal: {
-          DEFAULT: '#0a0a0a',
-          soft: '#161616',
+          DEFAULT: '#050505',
+          soft: '#0c0c0e',
           mute: '#525252',
           mist: '#a3a3a3',
         },
