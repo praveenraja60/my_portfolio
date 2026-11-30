@@ -57,7 +57,7 @@ export function Intro() {
     <AnimatePresence>
       {phase !== "gone" && (
         <motion.div
-          className="fixed inset-0 z-[80] flex items-center justify-center overflow-hidden bg-cream text-charcoal"
+          className="fixed inset-0 z-[80] flex items-center justify-center overflow-hidden bg-[#050505] text-white"
           initial={{ opacity: 1 }}
           animate={{ opacity: phase === "exit" ? 0 : 1 }}
           exit={{ opacity: 0 }}
@@ -86,7 +86,7 @@ export function Intro() {
                     cy="60"
                     r={RADIUS}
                     fill="none"
-                    stroke="#e07a52"
+                    stroke="#ff1744"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                     strokeDasharray={CIRC}
@@ -109,7 +109,7 @@ export function Intro() {
                 transition={{ duration: 0.3 }}
               >
                 <p
-                  className="font-italic-display text-[clamp(5.5rem,18vw,9.5rem)] leading-none tracking-wide text-charcoal"
+                  className="font-italic-display text-[clamp(5.5rem,18vw,9.5rem)] leading-none tracking-wide text-white"
                   aria-label="HELLO"
                 >
                   {letters.map((letter, index) => (

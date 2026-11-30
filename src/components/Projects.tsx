@@ -11,7 +11,7 @@ const projects = [
     summary:
       "Full-stack tickets — status, employee time, hours spent, and conversation history.",
     stack: ["React.js", "Node.js", "Time tracking"],
-    cover: "from-[#f7f4fb] via-[#b7d4ea] to-[#f4a27a]",
+    cover: "from-[#050505] via-[#043e56] to-[#ff1744]",
   },
   {
     index: "02",
@@ -19,7 +19,7 @@ const projects = [
     type: "Digylax",
     summary: "Front-end, back-end, and integrations for a supply product.",
     stack: ["React.js", "Node.js", "Integrations"],
-    cover: "from-[#e4f1f8] via-[#9ec6e2] to-[#f7f4fb]",
+    cover: "from-[#050505] via-[#005f82] to-[#00a0e3]",
   },
   {
     index: "03",
@@ -27,7 +27,7 @@ const projects = [
     type: "Digylax",
     summary: "Ongoing development of the Human Resource Management System.",
     stack: ["React.js", "Node.js", "HR workflows"],
-    cover: "from-[#ffe4d4] via-[#f4a27a] to-[#f7f4fb]",
+    cover: "from-[#3a000a] via-[#ff1744] to-[#050505]",
   },
   {
     index: "04",
@@ -35,7 +35,7 @@ const projects = [
     type: "Commerce",
     summary: "React Native grocery flows with alerts, delivery, and Razorpay.",
     stack: ["React Native", "Razorpay"],
-    cover: "from-[#d3e7f4] via-[#7eb4d6] to-[#fbf9fd]",
+    cover: "from-[#021f2c] via-[#007ba7] to-[#050505]",
   },
   {
     index: "05",
@@ -43,7 +43,7 @@ const projects = [
     type: "Operations",
     summary: "Responsive ordering flows and admin-facing service tools.",
     stack: ["React.js", "Admin panel"],
-    cover: "from-[#f8b892] via-[#ee8d62] to-[#f7f4fb]",
+    cover: "from-[#6e0014] via-[#ff3355] to-[#050505]",
   },
   {
     index: "06",
@@ -52,7 +52,7 @@ const projects = [
     summary:
       "Usability, speed, and cleaner interactions for a local service product.",
     stack: ["React.js", "Tailwind CSS"],
-    cover: "from-[#f7f4fb] via-[#b7d4ea] to-[#ffe4d4]",
+    cover: "from-[#050505] via-[#00a0e3] to-[#0c0c0e]",
   },
 ];
 
@@ -60,7 +60,7 @@ export function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden bg-cobalt-100 py-14 text-charcoal sm:py-16"
+      className="relative overflow-hidden bg-black py-14 text-white sm:py-16"
     >
       <Atmosphere />
       <div className="relative mx-auto max-w-[88rem] px-4 sm:px-6 lg:px-10">
@@ -69,7 +69,7 @@ export function Projects() {
             <p className="eyebrow">Projects</p>
             <h2 className="section-title mt-3">Selected work</h2>
           </div>
-          <p className="max-w-sm font-sans text-sm font-light leading-6 text-charcoal/50">
+          <p className="max-w-sm font-sans text-sm font-light leading-6 text-white/50">
             Cinematic covers for now. Screenshots can replace them later.
           </p>
         </div>
@@ -102,19 +102,19 @@ export function Projects() {
                   aria-hidden="true"
                 />
                 <span className="card-shine" aria-hidden="true" />
-                <div className="absolute inset-0 flex items-center justify-between px-4 text-charcoal/80">
+                <div className="absolute inset-0 flex items-center justify-between px-4 text-white/80">
                   <span className="font-sans text-[0.65rem] uppercase tracking-[0.18em]">
                     {project.index} · {project.type}
                   </span>
-                  <ArrowUpRight className="h-4 w-4 transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-charcoal" />
+                  <ArrowUpRight className="h-4 w-4 transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
                 </div>
               </div>
 
               <div className="flex flex-1 flex-col gap-2 px-4 py-3.5">
-                <h3 className="font-display text-xl font-semibold tracking-[-0.03em] text-charcoal">
+                <h3 className="font-display text-xl font-semibold tracking-[-0.03em] text-white">
                   {project.title}
                 </h3>
-                <p className="font-sans text-[0.8rem] font-light leading-5 text-charcoal/55">
+                <p className="font-sans text-[0.8rem] font-light leading-5 text-white/55">
                   {project.summary}
                 </p>
                 <div className="mt-auto flex flex-wrap gap-1.5 pt-2">

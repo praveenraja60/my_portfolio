@@ -4,37 +4,36 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Warm sunset peach
+        // Neon red
         ember: {
-          50: '#fff6f0',
-          100: '#ffe4d4',
-          200: '#ffd0b5',
-          300: '#f8b892',
-          400: '#f4a27a',
-          500: '#ee8d62',
-          600: '#e07a52',
-          700: '#c4623f',
-          800: '#8d4630',
-          900: '#5c2e20',
+          50: '#fff1f3',
+          100: '#ffd6dc',
+          200: '#ffadba',
+          300: '#ff6b80',
+          400: '#ff3355',
+          500: '#ff1744',
+          600: '#e1062e',
+          700: '#b00020',
+          800: '#6e0014',
+          900: '#3a000a',
         },
-        // Powder blue
+        // Cerulean blue
         cobalt: {
-          50: '#f4f9fc',
-          100: '#e4f1f8',
-          200: '#d3e7f4',
-          300: '#b7d4ea',
-          400: '#9ec6e2',
-          500: '#7eb4d6',
-          600: '#5e97bb',
-          700: '#45789a',
-          800: '#2f5874',
-          900: '#1d3a4e',
+          50: '#e8f8ff',
+          100: '#c5eeff',
+          200: '#8fddff',
+          300: '#4ec8ff',
+          400: '#1aadf0',
+          500: '#00a0e3',
+          600: '#007ba7',
+          700: '#005f82',
+          800: '#043e56',
+          900: '#021f2c',
         },
-        // Soft lavender white
         cream: {
-          DEFAULT: '#f7f4fb',
-          soft: '#fbf9fd',
-          deep: '#efeaf6',
+          DEFAULT: '#f7f7f8',
+          soft: '#ffffff',
+          deep: '#ececef',
         },
         // Soft navy-tinted mid surfaces (Experience)
         sand: {
@@ -44,10 +43,10 @@ export default {
         },
         // Midnight navy — dark surfaces / text
         charcoal: {
-          DEFAULT: '#3c3452',
-          soft: '#514868',
-          mute: '#6d6580',
-          mist: '#9a93aa',
+          DEFAULT: '#050505',
+          soft: '#0c0c0e',
+          mute: '#a3a3a3',
+          mist: '#d4d4d4',
         },
       },
       borderRadius: {

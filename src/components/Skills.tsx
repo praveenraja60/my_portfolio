@@ -38,7 +38,7 @@ const skillGroups: {
       icon: "bg-ember-600 text-charcoal",
       bar: "bg-ember-500",
       tag: "bg-white/10 text-charcoal",
-      title: "text-charcoal",
+      title: "text-white",
     },
   },
   {
@@ -77,7 +77,7 @@ const skillGroups: {
       icon: "bg-white text-ember-800",
       bar: "bg-white",
       tag: "bg-white/10 text-charcoal",
-      title: "text-charcoal",
+      title: "text-white",
     },
   },
   {
@@ -115,7 +115,7 @@ const skillGroups: {
       icon: "bg-ember-500 text-charcoal",
       bar: "bg-ember-400",
       tag: "bg-ember-900 text-ember-100",
-      title: "text-charcoal",
+      title: "text-white",
     },
   },
   {
@@ -141,7 +141,7 @@ const skillGroups: {
       icon: "bg-white text-ember-800",
       bar: "bg-white",
       tag: "bg-white/30 text-charcoal",
-      title: "text-charcoal",
+      title: "text-white",
     },
   },
 ];
@@ -161,7 +161,7 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-cobalt-50 py-14 text-charcoal sm:py-16"
+      className="relative overflow-hidden bg-black py-14 text-white sm:py-16"
     >
       <Atmosphere tone="wine" />
 

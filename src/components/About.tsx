@@ -14,7 +14,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-cream-soft py-14 text-charcoal sm:py-16"
+      className="relative overflow-hidden bg-black py-14 text-white sm:py-16"
     >
       <Atmosphere tone="light" />
       <div className="relative mx-auto grid max-w-[88rem] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[auto_1fr] lg:gap-12 lg:px-8">
@@ -31,7 +31,7 @@ export function About() {
               className="h-full w-full object-cover object-[center_16%]"
             />
           </div>
-          <p className="mt-4 font-sans text-xs uppercase tracking-[0.2em] text-black/45">
+          <p className="mt-4 font-sans text-xs uppercase tracking-[0.2em] text-white/45">
             India · Full-stack product lead
           </p>
         </motion.div>
@@ -50,13 +50,13 @@ export function About() {
           </motion.p>
           <motion.h2
             variants={fadeUp}
-            className="mt-3 font-display text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-black"
+            className="mt-3 font-display text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-white"
           >
             Interfaces with the weight of a product studio.
           </motion.h2>
           <motion.p
             variants={fadeUp}
-            className="mt-4 max-w-2xl font-sans text-sm leading-7 text-black/70 sm:text-base"
+            className="mt-4 max-w-2xl font-sans text-sm leading-7 text-white/70 sm:text-base"
           >
             I lead product development at Digylax — HRMS, Ticket Management
             System, and Supplys Spot. The work sits between team leadership,
@@ -64,7 +64,7 @@ export function About() {
           </motion.p>
           <motion.p
             variants={fadeUp}
-            className="mt-3 max-w-2xl font-sans text-sm leading-7 text-black/70 sm:text-base"
+            className="mt-3 max-w-2xl font-sans text-sm leading-7 text-white/70 sm:text-base"
           >
             Earlier years were spent modernizing React and React Native products
             across commerce, healthcare, and operations — always with a bias
@@ -75,11 +75,11 @@ export function About() {
             className="mt-6 grid gap-2 sm:grid-cols-2"
           >
             {focusAreas.map((item, index) => (
-              <div key={item} className="bg-white p-5">
+              <div key={item} className="rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="font-display text-sm text-ember-600">
                   0{index + 1}
                 </p>
-                <p className="mt-3 font-sans text-sm font-medium text-black">
+                <p className="mt-3 font-sans text-sm font-medium text-white">
                   {item}
                 </p>
               </div>

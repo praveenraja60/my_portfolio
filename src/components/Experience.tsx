@@ -203,7 +203,7 @@ export function Experience() {
   return (
     <section
       id="experience"
-      className="relative overflow-hidden bg-cream-deep py-14 text-charcoal sm:py-16"
+      className="relative overflow-hidden bg-black py-14 text-white sm:py-16"
     >
       <Atmosphere />
       <div className="relative mx-auto max-w-[88rem] px-4 sm:px-6 lg:px-10">
@@ -259,26 +259,26 @@ export function Experience() {
                   }`}
                 >
                   <div className="flex flex-wrap items-center gap-2">
-                    <p className="rounded-full border border-white/10 px-3 py-1 font-sans text-sm text-charcoal/80">
+                    <p className="rounded-full border border-white/10 px-3 py-1 font-sans text-sm text-white/80">
                       {exp.date}
                     </p>
                     {exp.current && (
-                      <span className="rounded-full bg-ember-600 px-3 py-1 font-sans text-[0.65rem] font-semibold uppercase tracking-wider text-charcoal">
+                      <span className="rounded-full bg-ember-600 px-3 py-1 font-sans text-[0.65rem] font-semibold uppercase tracking-wider text-white">
                         Current
                       </span>
                     )}
-                    <span className="font-sans text-xs uppercase tracking-wider text-charcoal/40">
+                    <span className="font-sans text-xs uppercase tracking-wider text-white/40">
                       {exp.location}
                     </span>
                   </div>
 
-                  <h3 className="mt-4 font-display text-2xl font-semibold tracking-display text-charcoal sm:text-[1.75rem]">
+                  <h3 className="mt-4 font-display text-2xl font-semibold tracking-display text-white sm:text-[1.75rem]">
                     {exp.position}
                   </h3>
-                  <p className="mt-2 font-sans text-base font-medium text-charcoal/60">
+                  <p className="mt-2 font-sans text-base font-medium text-white/60">
                     {exp.company}
                     {exp.companyNote ? (
-                      <span className="text-charcoal/40"> ({exp.companyNote})</span>
+                      <span className="text-white/40"> ({exp.companyNote})</span>
                     ) : null}
                   </p>
 
@@ -290,7 +290,7 @@ export function Experience() {
                     {exp.highlights.map((item, pointIndex) => (
                       <li
                         key={item}
-                        className="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5 font-sans text-sm leading-6 text-charcoal/60"
+                        className="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5 font-sans text-sm leading-6 text-white/60"
                       >
                         <span className="mb-2 inline-flex font-display text-[0.65rem] font-semibold text-ember-400">
                           {String(pointIndex + 1).padStart(2, "0")}
