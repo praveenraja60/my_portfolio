@@ -35,10 +35,10 @@ const skillGroups: {
     skills: ["React.js", "JavaScript", "TypeScript", "HTML5 / CSS3"],
     tone: {
       card: "border-white/15 bg-white",
-      icon: "bg-ember-600 text-charcoal",
+      icon: "bg-ember-500 text-white",
       bar: "bg-ember-500",
-      tag: "bg-white/10 text-charcoal",
-      title: "text-white",
+      tag: "bg-black/5 text-black",
+      title: "text-black",
     },
   },
   {
@@ -48,9 +48,9 @@ const skillGroups: {
     skills: ["Tailwind CSS", "Material UI", "Bootstrap", "Reactstrap"],
     tone: {
       card: "border-white/40 bg-white",
-      icon: "bg-ember-700 text-charcoal",
+      icon: "bg-ember-600 text-white",
       bar: "bg-ember-700",
-      tag: "bg-ember-50 text-ember-800",
+      tag: "bg-black/5 text-black",
       title: "text-black",
     },
   },
@@ -61,9 +61,9 @@ const skillGroups: {
     skills: ["React Native", "Android / iOS", "Push Notifications", "Razorpay"],
     tone: {
       card: "border-ember-300 bg-ember-50",
-      icon: "bg-white text-charcoal",
-      bar: "bg-white",
-      tag: "bg-ember-100 text-ember-800",
+      icon: "bg-ember-600 text-white",
+      bar: "bg-ember-600",
+      tag: "bg-white text-ember-900",
       title: "text-ember-900",
     },
   },
@@ -76,7 +76,7 @@ const skillGroups: {
       card: "border-white/10 bg-ember-900",
       icon: "bg-white text-ember-800",
       bar: "bg-white",
-      tag: "bg-white/10 text-charcoal",
+      tag: "bg-white/15 text-white",
       title: "text-white",
     },
   },
@@ -94,9 +94,9 @@ const skillGroups: {
     ],
     tone: {
       card: "border-black/10 bg-white",
-      icon: "bg-ember-600 text-charcoal",
+      icon: "bg-ember-500 text-white",
       bar: "bg-ember-600",
-      tag: "bg-white text-charcoal",
+      tag: "bg-black/5 text-black",
       title: "text-black",
     },
   },
@@ -112,10 +112,10 @@ const skillGroups: {
     ],
     tone: {
       card: "border-white/20 bg-white",
-      icon: "bg-ember-500 text-charcoal",
+      icon: "bg-ember-500 text-white",
       bar: "bg-ember-400",
-      tag: "bg-ember-900 text-ember-100",
-      title: "text-white",
+      tag: "bg-black/5 text-black",
+      title: "text-black",
     },
   },
   {
@@ -125,10 +125,10 @@ const skillGroups: {
     skills: ["Cursor", "Amazon Q", "Bolt", "Gemini"],
     tone: {
       card: "border-ember-200 bg-white",
-      icon: "bg-ember-800 text-charcoal",
+      icon: "bg-ember-600 text-white",
       bar: "bg-ember-800",
-      tag: "bg-ember-50 text-ember-800",
-      title: "text-ember-900",
+      tag: "bg-black/5 text-black",
+      title: "text-black",
     },
   },
   {
@@ -140,21 +140,21 @@ const skillGroups: {
       card: "border-white/15 bg-ember-700",
       icon: "bg-white text-ember-800",
       bar: "bg-white",
-      tag: "bg-white/30 text-charcoal",
+      tag: "bg-white/20 text-white",
       title: "text-white",
     },
   },
 ];
 
 const highlightSkills = [
-  { name: "React.js", color: "bg-white text-charcoal border-black" },
-  { name: "Node.js", color: "bg-white text-ember-800 border-white" },
-  { name: "TypeScript", color: "bg-ember-900 text-charcoal border-ember-700" },
+  { name: "React.js", color: "bg-white text-black border-white" },
+  { name: "Node.js", color: "bg-white text-black border-white" },
+  { name: "TypeScript", color: "bg-ember-900 text-white border-ember-700" },
   { name: "React Native", color: "bg-white text-black border-white" },
-  { name: "Freshworks", color: "bg-ember-600 text-charcoal border-ember-500" },
-  { name: "Analysis", color: "bg-white text-charcoal border-black" },
-  { name: "Release Management", color: "bg-white text-ember-900 border-white" },
-  { name: "Team Leadership", color: "bg-ember-700 text-charcoal border-ember-600" },
+  { name: "Freshworks", color: "bg-ember-600 text-white border-ember-500" },
+  { name: "Analysis", color: "bg-white text-black border-white" },
+  { name: "Release Management", color: "bg-white text-black border-white" },
+  { name: "Team Leadership", color: "bg-ember-700 text-white border-ember-600" },
 ];
 
 export function Skills() {
@@ -202,7 +202,7 @@ export function Skills() {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5, delay: index * 0.04, ease: easeOut }}
                 whileHover={{ y: -6 }}
-                className={`group rounded-2xl border p-4 ${group.tone.card}`}
+                className={`group overflow-visible rounded-2xl border p-4 ${group.tone.card}`}
               >
                 <div className="flex items-center gap-3">
                   <motion.div
@@ -222,7 +222,7 @@ export function Skills() {
                   {group.skills.map((skill) => (
                     <span
                       key={skill}
-                      className={`inline-flex rounded-full px-2.5 py-1 font-sans text-[0.65rem] font-semibold ${group.tone.tag}`}
+                      className={`inline-flex rounded-full px-2.5 py-1 font-sans text-[0.72rem] font-medium leading-none ${group.tone.tag}`}
                     >
                       {skill}
                     </span>
