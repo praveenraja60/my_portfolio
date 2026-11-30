@@ -44,7 +44,7 @@ const experiences: ExperienceItem[] = [
       "API Integrations",
       "Release Management",
       "Client Communication",
-      "Product Development",
+      "Product Development", 
     ],
   },
   {
