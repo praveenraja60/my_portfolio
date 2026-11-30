@@ -34,8 +34,8 @@ export function Navbar() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
-      <nav className="mx-auto flex h-14 max-w-[88rem] items-center justify-between rounded-full border border-white/10 bg-black/75 px-3 pl-5 shadow-[0_20px_60px_-30px_rgba(0,0,0,0.8)] backdrop-blur-xl">
-        <a href="#home" onClick={closeMenu} className="font-display text-lg font-semibold tracking-display text-white">
+      <nav className="mx-auto flex h-14 max-w-[88rem] items-center justify-between rounded-full border border-cobalt-200 bg-cream/80 px-3 pl-5 shadow-[0_20px_60px_-30px_rgba(60,52,82,0.25)] backdrop-blur-xl">
+        <a href="#home" onClick={closeMenu} className="font-display text-lg font-semibold tracking-display text-charcoal">
           Praveen<span className="text-ember-500">.</span>
         </a>
 
@@ -45,13 +45,13 @@ export function Navbar() {
               key={item.href}
               href={item.href}
               className={`relative rounded-full px-3.5 py-2 font-sans text-[0.78rem] transition ${
-                active === item.href ? "text-charcoal" : "text-white/65 hover:text-white"
+                active === item.href ? "text-charcoal" : "text-charcoal/65 hover:text-charcoal"
               }`}
             >
               {active === item.href && (
                 <motion.span
                   layoutId="nav-pill"
-                  className="absolute inset-0 rounded-full bg-white"
+                  className="absolute inset-0 rounded-full bg-ember-300"
                   transition={{ type: "spring", stiffness: 380, damping: 32 }}
                 />
               )}
@@ -63,7 +63,7 @@ export function Navbar() {
         <a
           href="/Assets/Praveen Resume.pdf"
           download="Praveen_Rajkumar_Resume.pdf"
-          className="hidden rounded-full bg-white px-4 py-2 font-sans text-xs font-semibold text-charcoal transition hover:bg-ember-500 hover:text-white md:inline-flex"
+          className="hidden rounded-full bg-cobalt-300 px-4 py-2 font-sans text-xs font-semibold text-charcoal transition hover:bg-ember-400 md:inline-flex"
         >
           Resume
         </a>
@@ -71,7 +71,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setIsOpen((value) => !value)}
-          className="grid h-10 w-10 place-items-center rounded-full text-white md:hidden"
+          className="grid h-10 w-10 place-items-center rounded-full text-charcoal md:hidden"
           aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
         >
           {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -85,7 +85,7 @@ export function Navbar() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.25 }}
-          className="mx-auto mt-2 max-w-[88rem] rounded-3xl border border-white/10 bg-black/95 p-4 text-white backdrop-blur-xl md:hidden"
+          className="mx-auto mt-2 max-w-[88rem] rounded-3xl border border-cobalt-200 bg-cream/95 p-4 text-charcoal backdrop-blur-xl md:hidden"
         >
           {navItems.map((item) => (
             <a

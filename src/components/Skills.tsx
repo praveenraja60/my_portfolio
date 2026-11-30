@@ -34,11 +34,11 @@ const skillGroups: {
     summary: "Modern UI delivery with React, JavaScript, and TypeScript.",
     skills: ["React.js", "JavaScript", "TypeScript", "HTML5 / CSS3"],
     tone: {
-      card: "border-white/15 bg-black",
-      icon: "bg-ember-600 text-white",
+      card: "border-white/15 bg-white",
+      icon: "bg-ember-600 text-charcoal",
       bar: "bg-ember-500",
-      tag: "bg-white/10 text-white",
-      title: "text-white",
+      tag: "bg-white/10 text-charcoal",
+      title: "text-charcoal",
     },
   },
   {
@@ -48,7 +48,7 @@ const skillGroups: {
     skills: ["Tailwind CSS", "Material UI", "Bootstrap", "Reactstrap"],
     tone: {
       card: "border-white/40 bg-white",
-      icon: "bg-ember-700 text-white",
+      icon: "bg-ember-700 text-charcoal",
       bar: "bg-ember-700",
       tag: "bg-ember-50 text-ember-800",
       title: "text-black",
@@ -61,8 +61,8 @@ const skillGroups: {
     skills: ["React Native", "Android / iOS", "Push Notifications", "Razorpay"],
     tone: {
       card: "border-ember-300 bg-ember-50",
-      icon: "bg-black text-white",
-      bar: "bg-black",
+      icon: "bg-white text-charcoal",
+      bar: "bg-white",
       tag: "bg-ember-100 text-ember-800",
       title: "text-ember-900",
     },
@@ -76,8 +76,8 @@ const skillGroups: {
       card: "border-white/10 bg-ember-900",
       icon: "bg-white text-ember-800",
       bar: "bg-white",
-      tag: "bg-white/10 text-white",
-      title: "text-white",
+      tag: "bg-white/10 text-charcoal",
+      title: "text-charcoal",
     },
   },
   {
@@ -94,9 +94,9 @@ const skillGroups: {
     ],
     tone: {
       card: "border-black/10 bg-white",
-      icon: "bg-ember-600 text-white",
+      icon: "bg-ember-600 text-charcoal",
       bar: "bg-ember-600",
-      tag: "bg-black text-white",
+      tag: "bg-white text-charcoal",
       title: "text-black",
     },
   },
@@ -111,11 +111,11 @@ const skillGroups: {
       "Project Coordination",
     ],
     tone: {
-      card: "border-white/20 bg-black",
-      icon: "bg-ember-500 text-white",
+      card: "border-white/20 bg-white",
+      icon: "bg-ember-500 text-charcoal",
       bar: "bg-ember-400",
       tag: "bg-ember-900 text-ember-100",
-      title: "text-white",
+      title: "text-charcoal",
     },
   },
   {
@@ -125,7 +125,7 @@ const skillGroups: {
     skills: ["Cursor", "Amazon Q", "Bolt", "Gemini"],
     tone: {
       card: "border-ember-200 bg-white",
-      icon: "bg-ember-800 text-white",
+      icon: "bg-ember-800 text-charcoal",
       bar: "bg-ember-800",
       tag: "bg-ember-50 text-ember-800",
       title: "text-ember-900",
@@ -140,28 +140,28 @@ const skillGroups: {
       card: "border-white/15 bg-ember-700",
       icon: "bg-white text-ember-800",
       bar: "bg-white",
-      tag: "bg-black/30 text-white",
-      title: "text-white",
+      tag: "bg-white/30 text-charcoal",
+      title: "text-charcoal",
     },
   },
 ];
 
 const highlightSkills = [
-  { name: "React.js", color: "bg-black text-white border-black" },
+  { name: "React.js", color: "bg-white text-charcoal border-black" },
   { name: "Node.js", color: "bg-white text-ember-800 border-white" },
-  { name: "TypeScript", color: "bg-ember-900 text-white border-ember-700" },
+  { name: "TypeScript", color: "bg-ember-900 text-charcoal border-ember-700" },
   { name: "React Native", color: "bg-white text-black border-white" },
-  { name: "Freshworks", color: "bg-ember-600 text-white border-ember-500" },
-  { name: "Analysis", color: "bg-black text-white border-black" },
+  { name: "Freshworks", color: "bg-ember-600 text-charcoal border-ember-500" },
+  { name: "Analysis", color: "bg-white text-charcoal border-black" },
   { name: "Release Management", color: "bg-white text-ember-900 border-white" },
-  { name: "Team Leadership", color: "bg-ember-700 text-white border-ember-600" },
+  { name: "Team Leadership", color: "bg-ember-700 text-charcoal border-ember-600" },
 ];
 
 export function Skills() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-[#05070c] py-14 text-white sm:py-16"
+      className="relative overflow-hidden bg-cobalt-50 py-14 text-charcoal sm:py-16"
     >
       <Atmosphere tone="wine" />
 
@@ -171,7 +171,7 @@ export function Skills() {
           title="Technical skillset"
           description="A practical stack spanning frontend, mobile, backend, analysis, leadership, and AI tooling."
           align="split"
-          light
+          light={false}
         />
 
         <div className="mt-6 flex flex-wrap gap-2">

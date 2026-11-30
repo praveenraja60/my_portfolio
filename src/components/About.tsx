@@ -14,7 +14,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-white py-14 text-black sm:py-16"
+      className="relative overflow-hidden bg-cream-soft py-14 text-charcoal sm:py-16"
     >
       <Atmosphere tone="light" />
       <div className="relative mx-auto grid max-w-[88rem] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[auto_1fr] lg:gap-12 lg:px-8">

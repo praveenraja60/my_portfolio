@@ -38,7 +38,7 @@ export function SectionHeader({
         <motion.h2
           variants={fadeUp}
           className={`mt-4 font-display text-display-lg ${
-            light ? "text-cream" : "text-charcoal"
+            light ? "text-charcoal" : "text-charcoal"
           }`}
         >
           {title}

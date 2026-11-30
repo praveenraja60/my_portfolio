@@ -23,7 +23,7 @@ export function Home() {
     <section
       ref={stage}
       id="home"
-      className="relative overflow-hidden bg-black text-white"
+      className="relative overflow-hidden bg-cream text-charcoal"
     >
       <Atmosphere />
 
@@ -38,7 +38,7 @@ export function Home() {
           </motion.p>
           <motion.h1
             variants={fadeUp}
-            className="mt-4 font-display text-[clamp(3.4rem,7vw,6.4rem)] font-semibold leading-[0.88] tracking-[-0.055em] text-white"
+            className="mt-4 font-display text-[clamp(3.4rem,7vw,6.4rem)] font-semibold leading-[0.88] tracking-[-0.055em] text-charcoal"
           >
             {"Praveen".split("").map((letter, index) => (
               <motion.span
@@ -51,7 +51,7 @@ export function Home() {
                 {letter}
               </motion.span>
             ))}
-            <span className="block text-white/80">
+            <span className="block text-charcoal/80">
               {"Rajkumar".split("").map((letter, index) => (
                 <motion.span
                   key={`r-${index}`}
@@ -67,7 +67,7 @@ export function Home() {
           </motion.h1>
           <motion.p
             variants={fadeUp}
-            className="mt-5 max-w-xl font-sans text-base font-light leading-7 text-white/60"
+            className="mt-5 max-w-xl font-sans text-base font-light leading-7 text-charcoal/60"
           >
             Product development across HRMS, ticket systems, and supply
             platforms. Full-stack with React.js and Node.js — cinematic
@@ -89,7 +89,7 @@ export function Home() {
 
           <motion.div
             variants={fadeUp}
-            className="mt-8 grid max-w-lg grid-cols-3 gap-3 border-t border-white/10 pt-5"
+            className="mt-8 grid max-w-lg grid-cols-3 gap-3 border-t border-cobalt-200 pt-5"
           >
             {heroStats.map((stat, index) => (
               <motion.div
@@ -102,10 +102,10 @@ export function Home() {
                   ease: easeOut,
                 }}
               >
-                <p className="font-display text-3xl font-semibold tracking-display text-white">
+                <p className="font-display text-3xl font-semibold tracking-display text-charcoal">
                   {stat.value}
                 </p>
-                <p className="mt-1 font-sans text-xs uppercase tracking-[0.18em] text-white/45">
+                <p className="mt-1 font-sans text-xs uppercase tracking-[0.18em] text-charcoal/45">
                   {stat.label}
                 </p>
               </motion.div>
@@ -135,7 +135,7 @@ export function Home() {
           <motion.div
             animate={{ y: [0, -8, 0] }}
             transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
-            className="relative mx-auto aspect-square w-[min(100%,22rem)] overflow-hidden rounded-full border-4 border-white/80 shadow-[0_30px_80px_-30px_rgba(255,23,68,0.65)]"
+            className="relative mx-auto aspect-square w-[min(100%,22rem)] overflow-hidden rounded-full border-4 border-white shadow-[0_30px_80px_-30px_rgba(238,141,98,0.45)]"
           >
             <img
               src={portrait}
@@ -148,7 +148,7 @@ export function Home() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: [10, 0, -4, 0] }}
             transition={{ delay: 0.45, duration: 1.1, ease: easeOut }}
-            className="absolute -bottom-4 left-1/2 w-max max-w-[16rem] -translate-x-1/2 rounded-2xl bg-ember-600 px-4 py-2 text-center text-white shadow-[0_16px_40px_-18px_rgba(255,23,68,0.9)]"
+            className="absolute -bottom-4 left-1/2 w-max max-w-[16rem] -translate-x-1/2 rounded-2xl bg-ember-600 px-4 py-2 text-center text-charcoal shadow-[0_16px_40px_-18px_rgba(255,23,68,0.9)]"
           >
             <p className="font-sans text-[0.68rem] uppercase tracking-[0.16em]">
               Digylax · Product Development

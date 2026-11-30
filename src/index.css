@@ -4,9 +4,9 @@
 
 @layer base {
   :root {
-    color-scheme: dark;
-    --red: #ff1744;
-    --ink: #050505;
+    color-scheme: light;
+    --red: #ee8d62;
+    --ink: #3c3452;
   }
 
   html {
@@ -16,8 +16,8 @@
   body {
     margin: 0;
     min-width: 320px;
-    background: #050505;
-    color: #ffffff;
+    background: #f7f4fb;
+    color: #3c3452;
     font-family: "Sora", ui-sans-serif, system-ui, sans-serif;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -31,13 +31,19 @@
     font-optical-sizing: auto;
   }
 
+  .font-italic-display {
+    font-family: "Great Vibes", cursive;
+    font-style: normal;
+    font-weight: 400;
+  }
+
   section {
     scroll-margin-top: 4.5rem;
   }
 
   ::selection {
-    background: #ff1744;
-    color: #ffffff;
+    background: #f4a27a;
+    color: #3c3452;
   }
 
   img,
@@ -50,7 +56,7 @@
 @layer components {
   .eyebrow,
   .eyebrow-light {
-    @apply inline-flex items-center gap-3 font-sans text-[0.68rem] font-medium uppercase tracking-[0.22em] text-white/60;
+    @apply inline-flex items-center gap-3 font-sans text-[0.68rem] font-medium uppercase tracking-[0.22em] text-charcoal/70;
   }
 
   .eyebrow::before,
@@ -60,28 +66,28 @@
   }
 
   .section-title {
-    @apply font-display text-display-lg text-white;
+    @apply font-display text-display-lg text-charcoal;
   }
 
   .body-copy {
-    @apply font-sans text-base font-light leading-[1.85] text-white/60 sm:text-[1.05rem];
+    @apply font-sans text-base font-light leading-[1.85] text-charcoal/70 sm:text-[1.05rem];
   }
 
   .tag-pill,
   .tag-pill-dark {
-    @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 font-sans text-[0.68rem] font-medium tracking-wide text-white/70;
+    @apply inline-flex items-center rounded-full border border-cobalt-300 bg-cobalt-50 px-3 py-1 font-sans text-[0.68rem] font-medium tracking-wide text-charcoal/80;
   }
 
   .btn-primary {
-    @apply relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-white px-5 py-3 font-sans text-sm font-semibold text-charcoal transition duration-300 hover:-translate-y-0.5 hover:bg-ember-500 hover:text-white hover:shadow-[0_12px_30px_-12px_rgba(255,23,68,0.8)];
+    @apply relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-ember-400 px-5 py-3 font-sans text-sm font-semibold text-charcoal transition duration-300 hover:-translate-y-0.5 hover:bg-cobalt-300 hover:shadow-[0_12px_30px_-12px_rgba(244,162,122,0.8)];
   }
 
   .btn-ghost {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3 font-sans text-sm font-medium text-white backdrop-blur transition duration-300 hover:border-white/40 hover:bg-white/10;
+    @apply inline-flex items-center gap-2 rounded-full border border-cobalt-300 bg-white/60 px-5 py-3 font-sans text-sm font-medium text-charcoal backdrop-blur transition duration-300 hover:border-ember-300 hover:bg-white;
   }
 
   .frame {
-    @apply overflow-hidden rounded-[1.75rem] border border-white/10 bg-white/[0.03] transition duration-500 hover:border-cobalt-400/40 hover:shadow-[0_20px_50px_-28px_rgba(0,160,227,0.7)];
+    @apply overflow-hidden rounded-[1.75rem] border border-cobalt-200 bg-white/70 transition duration-500 hover:border-ember-300 hover:shadow-[0_20px_50px_-28px_rgba(126,180,214,0.7)];
   }
 
   .atmosphere {
